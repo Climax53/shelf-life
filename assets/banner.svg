@@ -3,16 +3,16 @@
   <desc>Cook what you already have. Waste a whole lot less.</desc>
   <rect width="1280" height="320" fill="#2E211A"/>
   <rect x="0" y="312" width="1280" height="8" fill="#6F8F58"/>
-  <text x="80" y="104" font-family="'Courier New', ui-monospace, monospace" font-size="22" letter-spacing="7" fill="#9FB583" font-weight="700">PANTRY &#183; MEALS</text>
-  <text x="76" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="86" font-weight="700" fill="#F5EFE4" letter-spacing="-1">Shelf-Life</text>
-  <text x="80" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#D8C9B6" font-weight="400">Cook what you already have. Waste a whole lot less.</text>
+  <text x="80" y="70" font-family="'Courier New', ui-monospace, monospace" font-size="22" letter-spacing="7" fill="#9FB583" font-weight="700">PANTRY &#183; MEALS</text>
+  <text x="76" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="86" font-weight="700" fill="#F5EFE4" letter-spacing="-1">Shelf-Life</text>
+  <text x="80" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#D8C9B6" font-weight="400">Cook what you already have. Waste a whole lot less.</text>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">
-    <rect x="80" y="266" width="118" height="38" rx="19" fill="none" stroke="#6F8F58" stroke-width="1.5"/>
-    <text x="139" y="291" fill="#9FB583" text-anchor="middle">No build</text>
-    <rect x="208" y="266" width="148" height="38" rx="19" fill="none" stroke="#6F8F58" stroke-width="1.5"/>
-    <text x="282" y="291" fill="#9FB583" text-anchor="middle">100% local</text>
-    <rect x="366" y="266" width="86" height="38" rx="19" fill="none" stroke="#6F8F58" stroke-width="1.5"/>
-    <text x="409" y="291" fill="#9FB583" text-anchor="middle">MIT</text>
+    <rect x="80" y="232" width="118" height="38" rx="19" fill="none" stroke="#6F8F58" stroke-width="1.5"/>
+    <text x="139" y="257" fill="#9FB583" text-anchor="middle">No build</text>
+    <rect x="208" y="232" width="148" height="38" rx="19" fill="none" stroke="#6F8F58" stroke-width="1.5"/>
+    <text x="282" y="257" fill="#9FB583" text-anchor="middle">100% local</text>
+    <rect x="366" y="232" width="86" height="38" rx="19" fill="none" stroke="#6F8F58" stroke-width="1.5"/>
+    <text x="409" y="257" fill="#9FB583" text-anchor="middle">MIT</text>
   </g>
   <g transform="translate(995,58)">
     <path d="M90 24 V8" stroke="#5F7A4A" stroke-width="3" stroke-linecap="round"/>
